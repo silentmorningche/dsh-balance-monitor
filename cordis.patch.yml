@@ -1,0 +1,7 @@
+- insert:
+    - id: balance-monitor
+      name: 'dsh-balance-monitor'
+      config:
+        refreshIntervalMs: 600000
+        requestTimeoutMs: 15000
+        providers: {}

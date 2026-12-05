@@ -1,0 +1,60 @@
+{
+  "name": "dsh-balance-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Shows the account balance of every model provider bound in DeepSeek Harness, following the session's current model.",
+  "license": "MIT",
+  "author": {
+    "name": "silentmorningche",
+    "url": "https://github.com/silentmorningche"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/silentmorningche/dsh-balance-monitor.git"
+  },
+  "homepage": "https://github.com/silentmorningche/dsh-balance-monitor#readme",
+  "bugs": {
+    "url": "https://github.com/silentmorningche/dsh-balance-monitor/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "balance",
+    "usage",
+    "llm",
+    "monitor"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "balance-rules.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

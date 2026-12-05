@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance Monitor",
+    "description": "Shows the account balance of the provider serving the session's current model, in the session header. Clicking the badge lists every provider you configured, each with its balance or a dash; clicking a provider name opens its console. Balance requests run on the Host, so your API keys never reach the browser. Built-in rules cover DeepSeek, MiniMax, Moonshot/Kimi, Zhipu and Alibaba Cloud Model Studio; for any other provider, declare a balance rule in the plugin configuration instead of changing the code."
+  }
+}
